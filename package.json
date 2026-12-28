@@ -1,0 +1,21 @@
+{
+  "name": "@fairground/plugin-bias-garden",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./ride/src/index.ts",
+    "./manifest": "./ride/src/manifest.ts"
+  },
+  "scripts": {
+    "ride:typecheck": "tsc -p ride/tsconfig.json",
+    "ride:test": "vitest run ride/test"
+  },
+  "devDependencies": {
+    "@fairground/runtime": "file:../fairground/packages/runtime",
+    "@types/node": "^22.10.2",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
