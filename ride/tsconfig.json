@@ -7,7 +7,11 @@
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "skipLibCheck": true,
-    "noEmit": true
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@fairground/runtime": ["../../../packages/fairground-runtime/src"]
+    }
   },
   "include": ["src"]
 }
