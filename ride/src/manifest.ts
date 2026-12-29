@@ -5,7 +5,7 @@ export const manifest: PluginManifest = {
   version: '1.0.0',
   apiVersion: '1',
   title: 'Bias Garden',
-  shortDescription: 'Practise spotting the mind’s shortcuts in small everyday scenes. A practice space, not a personality test.',
+  shortDescription: 'Ten common cognitive biases. A practice space, not a personality test.',
   category: 'focus',
   icon: '🌸',
   accent: '#335c48',
