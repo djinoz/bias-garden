@@ -31,5 +31,6 @@ export const manifest: PluginManifest = {
   },
   stateSchemaVersion: 1,
   privacy: { sensitivity: 'personal', cloudSyncDefault: 'on' },
+  backend: { storage: 'shell-snapshot', callables: [], collections: [], secrets: [] },
   routes: ['/flower/:id'],
 };
