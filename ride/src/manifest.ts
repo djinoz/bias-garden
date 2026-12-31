@@ -24,6 +24,8 @@ export const manifest: PluginManifest = {
   progress: {
     schemaVersion: 1,
     unit: 'items',
+    totalUnits: 11,
+    unitLabel: 'flowers practised',
     completionModel: 'percentage',
     streakEnabledByDefault: false,
     supportsResume: true,
